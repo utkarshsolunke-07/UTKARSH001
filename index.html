@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-edition="cyber2077">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UTKARSH v6.0.0 (V6V) — Encrypted Open-Source Atlas, AI Chat &amp; Live Verifier</title>
+  <meta name="description" content="Discover 134+ curated free open-source tools, hidden gems, weighted AI chat & ranking, 5-tool comparison, GitHub intelligence, live verification, and 10 offline browser tools." />
+  <script>(function(){try{var s=JSON.parse(localStorage.getItem('utkarsh_settings_v4')||'{}');var t=s.theme||localStorage.getItem('utkarsh_theme')||'dark';var d=t==='contrast'?'dark':t==='system'?(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t;document.documentElement.setAttribute('data-theme',d);document.documentElement.setAttribute('data-edition','cyber2077');if(t==='contrast')document.documentElement.setAttribute('data-contrast','high');}catch(e){}})();</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='14' fill='%230F5C4D'/%3E%3Cpath d='M32 10L50 28L32 54L14 28L32 10Z' stroke='%23F7F6F2' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M14 28H50' stroke='%23F7F6F2' stroke-width='2.2' stroke-opacity='0.75'/%3E%3Cpath d='M32 10L24 28L32 54L40 28L32 10Z' stroke='%23E2A24F' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#0F5C4D" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#discover" class="brand" data-nav="discover" id="brandLink">
+        <img src="./assets/favicon.svg" alt="UTKARSH logo" class="brand-mark" width="30" height="30" />
+        <span class="brand-wordmark">UTKARSH</span>
+        <span class="brand-sub">v6.0 V6V · Encrypted Atlas</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <button class="nav-btn is-active" type="button" data-nav="discover" id="navDiscover">Discover</button>
+        <button class="nav-btn" type="button" data-nav="ai" id="navAi">AI Chat</button>
+        <button class="nav-btn" type="button" data-nav="gems" id="navGems">Gems</button>
+        <button class="nav-btn" type="button" data-nav="github" id="navGithub">GitHub</button>
+        <button class="nav-btn" type="button" data-nav="lab" id="navLab">Lab</button>
+        <button class="nav-btn" type="button" data-nav="alternatives" id="navAlternatives">Savings</button>
+        <button class="nav-btn" type="button" data-nav="web" id="navWeb">Web</button>
+        <button class="nav-btn" type="button" data-nav="status" id="navStatus">Status</button>
+        <button class="nav-btn" type="button" data-nav="about" id="navAbout">Guide</button>
+        <button class="nav-btn" type="button" data-nav="stack" id="navStack">Stack <span class="nav-count stack-count-val">4</span></button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cmd-trigger" type="button" id="cmdTrigger" aria-label="Quick search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <span class="cmd-label">Search…</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" type="button" data-nav="settings" id="navSettingsBtn" title="Settings: Sound, 3D, Theme, AI Weights" aria-label="Settings">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+        <button class="icon-btn" type="button" id="themeToggle" aria-label="Toggle dark mode"></button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu-bar" aria-label="Mobile navigation">
+      <button class="nav-btn is-active" type="button" data-nav="discover">Discover</button>
+      <button class="nav-btn" type="button" data-nav="ai">AI Chat</button>
+      <button class="nav-btn" type="button" data-nav="gems">Gems</button>
+      <button class="nav-btn" type="button" data-nav="github">GitHub</button>
+      <button class="nav-btn" type="button" data-nav="lab">Lab</button>
+      <button class="nav-btn" type="button" data-nav="alternatives">Save</button>
+      <button class="nav-btn" type="button" data-nav="web">Web</button>
+      <button class="nav-btn" type="button" data-nav="status">Status</button>
+      <button class="nav-btn" type="button" data-nav="about">Guide</button>
+      <button class="nav-btn" type="button" data-nav="settings">Settings</button>
+      <button class="nav-btn" type="button" data-nav="stack">Stack (<span class="stack-count-val">4</span>)</button>
+    </nav>
+  </header>
+
+  <div id="offlineBanner" class="offline-banner" hidden role="status">
+    Offline mode active — viewing cached data &amp; offline browser utilities. Live network checks are paused.
+  </div>
+
+  <!-- Live Startup Verification & Hourly Auto-Update Pulse Bar -->
+  <div id="livePulseBar" class="live-pulse-bar" role="status" aria-live="polite">
+    <div class="container pulse-inner">
+      <div class="pulse-left">
+        <span class="pulse-chip" id="pulseMode">Checking…</span>
+        <span class="pulse-chip is-ok" id="pulseUrls">Verifying…</span>
+        <span class="pulse-chip is-ok" id="pulseAi">AI: Ready</span>
+      </div>
+      <div class="pulse-right">
+        <span class="pulse-chip" id="pulseCountdown">Refresh in 60m 00s</span>
+        <button class="btn btn-sm btn-ghost" type="button" id="pulseVerifyBtn" style="padding:3px 8px;font-size:11.5px;">Verify Now</button>
+        <button class="btn btn-sm btn-ghost" type="button" data-nav="status" style="padding:3px 8px;font-size:11.5px;">Monitor →</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent" class="container">
+    <!-- ── VIEW 1: DISCOVER ATLAS ─────────────────────────────────────────── -->
+    <section id="view-discover" class="view-section is-active">
+      <div class="hero">
+        <div class="hero-geo-shapes" aria-hidden="true">
+          <span class="geo-orb geo-orb-1"></span>
+          <span class="geo-orb geo-orb-2"></span>
+          <span class="geo-orb geo-orb-3"></span>
+          <svg class="geo-prism" viewBox="0 0 120 120" fill="none">
+            <polygon points="60,8 108,36 108,84 60,112 12,84 12,36" stroke="url(#utkGrad1)" stroke-width="1.6" fill="url(#utkGradFill)"/>
+            <polyline points="12,36 60,64 108,36" stroke="url(#utkGrad1)" stroke-width="1.4"/>
+            <line x1="60" y1="64" x2="60" y2="112" stroke="url(#utkGrad1)" stroke-width="1.4"/>
+            <circle cx="60" cy="8" r="3" fill="var(--accent)"/>
+            <circle cx="108" cy="36" r="2.5" fill="var(--gem)"/>
+            <circle cx="12" cy="84" r="2.5" fill="var(--violet)"/>
+            <defs>
+              <linearGradient id="utkGrad1" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="var(--accent)"/>
+                <stop offset="50%" stop-color="var(--violet)"/>
+                <stop offset="100%" stop-color="var(--gem)"/>
+              </linearGradient>
+              <linearGradient id="utkGradFill" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.12"/>
+                <stop offset="100%" stop-color="var(--violet)" stop-opacity="0.06"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <svg class="geo-ring" viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="42" stroke="var(--cyan)" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.45"/>
+            <circle cx="50" cy="50" r="28" stroke="var(--gem)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.4"/>
+            <polygon points="50,14 58,28 42,28" fill="var(--rose)" opacity="0.35"/>
+          </svg>
+        </div>
+        <div class="hero-content">
+          <div class="hero-eyebrow">उत्कर्ष v6.0 · CYBERPUNK 2077 EDITION</div>
+          <h1>Every great free tool, ranked &amp; verified live.</h1>
+          <p class="hero-lead">
+            134+ curated open-source apps, hidden gems across desktop &amp; Android F-Droid, live health verification, hourly auto-updates, an auto-rotating free AI advisor, and 10 offline browser tools.
+          </p>
+          <div class="hero-search">
+            <div class="search-input-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+              <input id="heroSearchInput" type="search" class="text-input" placeholder="Tools, repos, or ask AI…" />
+            </div>
+            <button id="heroSearchBtn" class="btn btn-primary" type="button">Filter Atlas</button>
+            <button id="heroAskAiBtn" class="btn" type="button">Ask AI Ranker</button>
+          </div>
+          <div class="hero-quick-tags">
+            <span>Replace:</span>
+            <button class="quick-tag" type="button" data-quick-query="Photoshop">Photoshop</button>
+            <button class="quick-tag" type="button" data-quick-query="Acrobat">Acrobat PDF</button>
+            <button class="quick-tag" type="button" data-quick-query="AirDrop">AirDrop</button>
+            <button class="quick-tag" type="button" data-quick-query="Postman">Postman</button>
+            <button class="quick-tag" type="button" data-quick-query="MATLAB">MATLAB</button>
+            <button class="quick-tag" type="button" data-quick-query="Android">Android FOSS</button>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="./assets/hero-archive.jpg?v=cyber2077" alt="Cyberpunk 2077 inspired netrunner holo-core floating above a rain-slicked neon cyber-grid" />
+          <div class="hero-media-caption">
+            <div class="hero-stat-strip">
+              <div><strong id="statTotalTools">164</strong>Verified Tools</div>
+              <div><strong id="statGemCount">76</strong>Hidden Gems</div>
+              <div><strong>16</strong>Categories</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillar-row">
+        <button class="pillar-card" type="button" data-nav="ai">
+          <div class="pillar-kicker">01 · Reasoning AI</div>
+          <h3 class="pillar-title">AI Search &amp; Ranker</h3>
+          <p class="pillar-desc">Explain why tools match, rank #1 vs #2 honestly, suggest complementary stacks, and auto-rotate free AI APIs.</p>
+        </button>
+        <button class="pillar-card" type="button" data-nav="status">
+          <div class="pillar-kicker">02 · Self-Healing</div>
+          <h3 class="pillar-title">Live Verifier &amp; Hourly Sync</h3>
+          <p class="pillar-desc">Checks URLs, GitHub Atom releases, Hacker News buzz, Flathub metadata, and AI API health every hour.</p>
+        </button>
+        <button class="pillar-card" type="button" data-nav="github">
+          <div class="pillar-kicker">03 · Connected</div>
+          <h3 class="pillar-title">GitHub Hub &amp; Lists</h3>
+          <p class="pillar-desc">Live repo search, Hidden Gem Radar, Repo Inspector, direct binary downloads, and 10 Awesome Lists.</p>
+        </button>
+        <button class="pillar-card" type="button" data-nav="lab">
+          <div class="pillar-kicker">04 · Zero Uploads</div>
+          <h3 class="pillar-title">10 Built-In Web Tools</h3>
+          <p class="pillar-desc">JSON, Base64, Hash/UUID/Password, Markdown, Regex, Image Compressor, Diff, Contrast, JWT &amp; CLI Builder.</p>
+        </button>
+      </div>
+
+      <div id="atlasAnchor" class="section-head">
+        <div>
+          <span class="section-eyebrow">Verified Directory · 16 Categories</span>
+          <h2>Browse the Free Software Atlas</h2>
+          <p>Click any tool for its full dossier: key capabilities, honest caveats, privacy/offline specs, live verification latency, latest release, and install commands.</p>
+        </div>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-top">
+          <div class="search-input-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input id="discoverSearch" type="search" class="text-input" placeholder="Filter by name, capability, license, or paid app…" />
+          </div>
+          <div class="filter-controls-group">
+            <select id="platformFilter" class="select-input" aria-label="Filter by platform">
+              <option value="all">All Platforms</option>
+              <option value="windows">Windows</option>
+              <option value="mac">macOS</option>
+              <option value="linux">Linux</option>
+              <option value="web">Web / Browser</option>
+              <option value="docker">Docker / Self-Host</option>
+              <option value="android">Android / F-Droid</option>
+              <option value="ios">iOS</option>
+              <option value="cli">CLI / Terminal</option>
+            </select>
+            <select id="licenseFilter" class="select-input" aria-label="Filter by license family">
+              <option value="all">All Licenses</option>
+              <option value="permissive">Permissive (MIT/Apache/BSD)</option>
+              <option value="copyleft">Copyleft (GPL/AGPL/MPL)</option>
+              <option value="oss">Open Source Only</option>
+            </select>
+            <select id="footprintFilter" class="select-input" aria-label="Filter by resource footprint">
+              <option value="all">Any Hardware</option>
+              <option value="light">Lightweight / Low RAM</option>
+              <option value="medium">Medium</option>
+              <option value="heavy">Heavy / GPU / Server</option>
+            </select>
+            <select id="sortSelect" class="select-input" aria-label="Sort tools">
+              <option value="gem">Sort: Hidden Gems First</option>
+              <option value="stars">Sort: Most Stars</option>
+              <option value="name">Sort: Name A–Z</option>
+              <option value="saved">Sort: Saved First</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chip-strip" role="tablist" aria-label="Filter by tier and attributes">
+          <button class="chip is-active" type="button" data-tier="all">All Tiers</button>
+          <button class="chip" type="button" data-tier="gem">Hidden Gems</button>
+          <button class="chip" type="button" data-tier="classic">Famous Classics</button>
+          <button class="chip" type="button" data-tier="web">Free Web &amp; Lists</button>
+          <button class="chip" type="button" id="offlineOnlyToggle" aria-pressed="false">Offline-Only</button>
+          <button class="chip" type="button" id="verifiedOnlyToggle" aria-pressed="false">Verified Online</button>
+          <button class="chip" type="button" id="clearAllFiltersBtn" style="display:none;">Clear Filters ✕</button>
+        </div>
+
+        <div class="chip-strip" id="categoryChips" aria-label="Filter by category"></div>
+      </div>
+
+      <div class="results-meta">
+        <span id="discoverMeta">Loading atlas…</span>
+        <span>Tip: Compare up to 5 tools side-by-side · Press <kbd>/</kbd> to search or <kbd>Ctrl+K</kbd></span>
+      </div>
+
+      <div id="discoverGrid" class="tools-grid"></div>
+
+      <div class="v6-spotlight-banner" role="region" aria-label="What is new in V6V" style="margin-top:42px;">
+        <div class="v6-spot-media">
+          <img src="./assets/gem-emblem.jpg?v=cyber2077" alt="Cyberpunk 2077 hexagonal cyber-shield encrypted vault emblem" />
+        </div>
+        <div class="v6-spot-copy">
+          <span class="badge-new-v6" style="display:inline-flex;">WHAT'S NEW · UTKARSH v6.0 (V6V)</span>
+          <h3>Encrypted, Illustrated &amp; Upgraded Across 164 Tools</h3>
+          <p>Explore <strong>30 newly added security, dev &amp; creative tools</strong>, <strong>12 free web &amp; 3D artifact hubs</strong>, our <strong>AES-256-GCM Encryption Vault</strong>, live <strong>OpenSSF Scorecard</strong> audits, and an upgraded <strong>Online AI Chat</strong> with Wikipedia &amp; DuckDuckGo live fallback.</p>
+          <div class="v6-spot-actions">
+            <button class="btn btn-primary btn-sm" type="button" data-nav="lab">Open AES-256 Vault</button>
+            <button class="btn btn-sm" type="button" data-nav="ai">Chat with AI</button>
+            <button class="btn btn-sm" type="button" data-nav="web">40 Web Resources</button>
+            <button class="btn btn-sm btn-ghost" type="button" data-nav="status">201/204 Verified</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── VIEW 2: SEARCH REASONING & RANKING AI ADVISOR ──────────────────── -->
+    <section id="view-ai" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">Deterministic Weighted Ranker + Multi-Turn AI Chat</span>
+          <h2>AI Chat Advisor &amp; Recommendation Engine</h2>
+          <p>Ask anything — software choices, OS/RAM constraints, comparisons, licensing, live verification, contact, or plans. Customizable weights: 30% Compatibility · 20% Features · 15% Privacy · 15% Maintenance · 10% UX · 10% Efficiency.</p>
+        </div>
+        <div class="flex-row">
+          <button class="btn btn-sm" type="button" data-nav="settings">Customize Weights</button>
+          <button class="btn btn-sm" type="button" data-nav="status">AI API Pool →</button>
+        </div>
+      </div>
+
+      <div class="ai-prompt-card">
+        <label class="field-label" for="aiQueryInput">Ask UTKARSH AI anything</label>
+        <div class="flex-row" style="align-items:stretch;">
+          <input id="aiQueryInput" type="search" class="text-input" style="flex:1;min-width:220px;" placeholder="e.g. lightweight completely free offline Photoshop alternative for Windows 8GB RAM" />
+          <select id="aiProviderSelect" class="select-input" style="width:auto;min-width:190px;" aria-label="Select AI engine or free API">
+            <option value="auto">AI: Auto (Best Free + Rotate)</option>
+            <option value="local-reasoner">AI: Deterministic Local Engine</option>
+            <option value="pollinations">AI: Pollinations.ai (Keyless)</option>
+            <option value="ollama">AI: Ollama (Local)</option>
+            <option value="gemini">AI: Google Gemini (Free Key)</option>
+            <option value="groq">AI: Groq (Free Key)</option>
+            <option value="openrouter">AI: OpenRouter :free</option>
+            <option value="sambanova">AI: SambaNova (Free Key)</option>
+          </select>
+          <button id="aiAskBtn" class="btn btn-primary" type="button">Ask &amp; Rank</button>
+        </div>
+        <div class="flex-row mt-sm">
+          <span class="muted-note">Try:</span>
+          <button class="chip" type="button" data-ai-preset="lightweight completely free offline Photoshop alternative for Windows 8GB RAM">Offline Photoshop (8GB)</button>
+          <button class="chip" type="button" data-ai-preset="Compare Bruno vs Yaak vs Hoppscotch for API testing">Bruno vs Yaak vs Hoppscotch</button>
+          <button class="chip" type="button" data-ai-preset="Why does HTTP 403 show partially verified?">Why HTTP 403?</button>
+          <button class="chip" type="button" data-ai-preset="What are UTKARSH plans, benefits, and contact Gmail?">Plans &amp; Contact</button>
+          <button class="chip" type="button" data-ai-preset="MIT vs GPL vs AGPL license difference">MIT vs GPL vs AGPL</button>
+          <button class="chip" type="button" data-ai-preset="Best hidden gem Android F-Droid apps for privacy and offline maps">Android F-Droid Gems</button>
+        </div>
+      </div>
+
+      <div id="aiChatHistory"></div>
+      <div id="aiResults"></div>
+    </section>
+
+    <!-- ── VIEW 3: HIDDEN GEMS ────────────────────────────────────────────── -->
+    <section id="view-gems" class="view-section">
+      <div class="gem-spotlight">
+        <div class="gem-spotlight-img">
+          <img src="./assets/gems-banner.jpg?v=cyber2077" alt="Precision-cut glowing cyan and gold Cyberpunk gemstone floating inside neon orbital rings" />
+        </div>
+        <div>
+          <span class="section-eyebrow">Spotlight Collection</span>
+          <h2>Essential software most people have never heard of.</h2>
+          <p>Indie, Rust-powered, F-Droid Android, CAD, science, and offline-first gems that replace costly subscriptions cleanly with zero ads or tracking.</p>
+          <div class="flex-row">
+            <button class="btn btn-primary btn-sm" type="button" data-nav="ai">Ask AI to Rank Gems</button>
+            <button class="btn btn-sm" type="button" data-nav="github">Scan Live GitHub Gems</button>
+          </div>
+        </div>
+      </div>
+      <div id="gemsGrid" class="tools-grid"></div>
+    </section>
+
+    <!-- ── VIEW 4: LIVE GITHUB HUB ────────────────────────────────────────── -->
+    <section id="view-github" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">Live Free Source Connector</span>
+          <h2>GitHub Repository Hub</h2>
+          <p>Search GitHub, run the Hidden Gem Radar, inspect releases/files/READMEs, and browse 10 live Awesome Lists via unlimited <code>raw.githubusercontent.com</code>.</p>
+        </div>
+      </div>
+
+      <div class="gh-status-bar">
+        <div class="gh-rate-indicator" id="ghRateBadge">
+          <span class="status-dot"></span>
+          <span class="gh-rate-text">GitHub API · Ready</span>
+        </div>
+        <button class="btn btn-sm btn-ghost" type="button" id="ghTokenToggleBtn">Optional Free Token (5,000/hr)</button>
+      </div>
+
+      <div id="ghTokenBar" class="surface-card mb-sm hidden">
+        <p class="muted-note" style="margin:0 0 8px;">Optional: Paste a zero-scope public GitHub token to raise limits from 60/hr to 5,000/hr (stored strictly in your browser <code>localStorage</code>).</p>
+        <div class="flex-row">
+          <input id="ghTokenInput" type="password" class="text-input" style="max-width:380px;font-family:var(--font-mono);" placeholder="github_pat_..." />
+          <button class="btn btn-primary btn-sm" type="button" id="ghTokenSaveBtn">Save Locally</button>
+        </div>
+      </div>
+
+      <div class="subtabs" role="tablist">
+        <button class="subtab-btn is-active" type="button" data-gh-tab="search" id="ghTabSearch">Live Search &amp; Gem Radar</button>
+        <button class="subtab-btn" type="button" data-gh-tab="inspector" id="ghTabInspector">Repo Inspector</button>
+        <button class="subtab-btn" type="button" data-gh-tab="awesome" id="ghTabAwesome">Awesome Lists Reader</button>
+      </div>
+
+      <div id="gh-panel-search" class="gh-panel is-active">
+        <div class="surface-card mb-sm">
+          <div class="gh-search-form">
+            <input id="ghSearchQuery" type="search" class="text-input" placeholder="e.g. pdf editor, rust cli, self-hosted…" value="self-hosted utility" />
+            <select id="ghSearchLang" class="select-input"><option value="">Any Language</option><option value="rust">Rust</option><option value="go">Go</option><option value="typescript">TypeScript</option><option value="python">Python</option><option value="c++">C++</option><option value="kotlin">Kotlin</option></select>
+            <select id="ghSearchLicense" class="select-input"><option value="">Any License</option><option value="mit">MIT</option><option value="apache-2.0">Apache-2.0</option><option value="gpl-3.0">GPL-3.0</option><option value="agpl-3.0">AGPL-3.0</option></select>
+            <select id="ghSearchSort" class="select-input"><option value="stars">Sort: Stars</option><option value="updated">Sort: Updated</option><option value="forks">Sort: Forks</option></select>
+            <button id="ghSearchBtn" class="btn btn-primary" type="button">Search GitHub</button>
+          </div>
+          <div class="flex-row">
+            <button id="ghRadarBtn" class="btn btn-sm" type="button">Run Hidden Gem Radar (200–6k stars, active last 45d)</button>
+            <span class="muted-note">Results cache locally for 6 hours.</span>
+          </div>
+        </div>
+        <div id="ghSearchResults"><div class="empty-state"><h3>Search GitHub for free</h3><p>Click <strong>Search GitHub</strong> or <strong>Run Hidden Gem Radar</strong> above.</p></div></div>
+      </div>
+
+      <div id="gh-panel-inspector" class="gh-panel">
+        <div class="surface-card mb-sm">
+          <div class="flex-row">
+            <input id="ghInspectInput" type="search" class="text-input" style="flex:1;min-width:240px;font-family:var(--font-mono);" placeholder="owner/repo (e.g. localsend/localsend)" value="localsend/localsend" />
+            <button id="ghInspectBtn" class="btn btn-primary" type="button">Inspect Repository</button>
+          </div>
+          <div class="flex-row mt-sm">
+            <span class="muted-note">Quick inspect:</span>
+            <button class="chip" type="button" data-quick-inspect="localsend/localsend">localsend</button>
+            <button class="chip" type="button" data-quick-inspect="Stirling-Tools/Stirling-PDF">Stirling-PDF</button>
+            <button class="chip" type="button" data-quick-inspect="ImranR98/Obtainium">Obtainium</button>
+            <button class="chip" type="button" data-quick-inspect="typst/typst">typst</button>
+            <button class="chip" type="button" data-quick-inspect="sxyazi/yazi">yazi</button>
+          </div>
+        </div>
+        <div id="ghInspectorOutput"><div class="empty-state"><h3>Full GitHub Repository Inspector</h3><p>Inspect live stars, forks, license, releases, files, contributors, README, and free shortcuts (<code>github.dev</code>, ZIP, StackBlitz, jsDelivr).</p></div></div>
+      </div>
+
+      <div id="gh-panel-awesome" class="gh-panel">
+        <div class="awesome-grid">
+          <div id="awesomeSourceList"></div>
+          <div id="ghAwesomeContent"><div class="empty-state"><h3>Select a live Awesome List</h3><p>Streams directly from <code>raw.githubusercontent.com</code> with <strong>no REST API rate limit</strong>.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── VIEW 5: UTILITY LAB ────────────────────────────────────────────── -->
+    <section id="view-lab" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">100% Client-Side · Offline Ready</span>
+          <h2>Free Browser Utility Lab</h2>
+          <p>10 essential tools running locally in your browser — zero server uploads, zero ads, zero logins.</p>
+        </div>
+      </div>
+      <div class="lab-layout"><div id="labNav" class="lab-nav"></div><div id="labStage" class="lab-stage"></div></div>
+    </section>
+
+    <!-- ── VIEW 6: PAID → FREE CALCULATOR ─────────────────────────────────── -->
+    <section id="view-alternatives" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">Subscription Freedom Calculator</span>
+          <h2>Replace Paid Software with Free Open Source</h2>
+          <p>Check paid apps you want to drop and export one-click free install scripts.</p>
+        </div>
+        <div class="flex-row">
+          <button id="billingToggle" class="btn btn-sm" type="button">Annual (/yr)</button>
+          <button id="currencyToggle" class="btn btn-sm" type="button">$ USD</button>
+        </div>
+      </div>
+      <div class="alt-summary-bar">
+        <div>
+          <span class="section-eyebrow">Estimated Annual Savings</span>
+          <div id="savingsFigure" class="savings-figure">$0/yr</div>
+          <div id="savingsCount" class="muted-note mt-sm">Select items below</div>
+        </div>
+        <div class="flex-row">
+          <button id="altSaveToStack" class="btn btn-primary btn-sm" type="button">Add to My Stack</button>
+          <button id="altExportPs1" class="btn btn-sm" type="button">Windows .ps1</button>
+          <button id="altExportSh" class="btn btn-sm" type="button">macOS/Linux .sh</button>
+        </div>
+      </div>
+      <div id="altGrid" class="alt-grid"></div>
+    </section>
+
+    <!-- ── VIEW 7: FREE WEB UNIVERSE ──────────────────────────────────────── -->
+    <section id="view-web" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">High-Potential Free Web Ecosystem</span>
+          <h2>Free APIs, Static Hosts, Learning &amp; CC0 Media</h2>
+          <p>Updated late-2026 free-tier directory including HN Algolia, Flathub v2, GitHub Atom feeds, Open-Meteo, and zero-cost hosting.</p>
+        </div>
+      </div>
+      <div id="webGroupChips" class="chip-strip mb-sm"></div>
+      <div id="webGrid" class="web-grid mt-sm"></div>
+    </section>
+
+    <!-- ── VIEW 8: LIVE HEALTH, AI API POOL & HOURLY UPDATER ──────────────── -->
+    <section id="view-status" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">Self-Verifying Backend &amp; Auto-Updater</span>
+          <h2>Live Health Monitor &amp; Free AI API Router</h2>
+          <p>Checks every tool URL, refreshes GitHub Atom releases + Hacker News open-source buzz, probes AI providers, and auto-rotates before expiry/quota exhaustion every 60 minutes.</p>
+        </div>
+        <div class="flex-row">
+          <button class="btn btn-primary btn-sm" type="button" id="statusVerifyBtn">Verify All URLs</button>
+          <button class="btn btn-sm" type="button" id="statusRefreshBtn">Refresh Live Feeds</button>
+        </div>
+      </div>
+
+      <div id="statusSummaryCards" class="inspector-stats mb-sm"></div>
+
+      <div class="surface-card mb-sm">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+          <div>
+            <h3 style="font-family:var(--font-serif);font-size:23px;margin:0;">Free AI Provider Pool &amp; Auto-Rotation</h3>
+            <p class="muted-note" id="aiPoolMeta" style="margin:2px 0 0;">Automatically rotates away from failed, rate-limited, or expiring APIs.</p>
+          </div>
+          <div class="flex-row">
+            <button class="btn btn-sm" type="button" id="statusProbeAiBtn">Probe All Providers</button>
+            <button class="btn btn-sm" type="button" id="statusRotateAiBtn">Rotate Now</button>
+          </div>
+        </div>
+        <div id="aiPoolList"></div>
+        <details class="mt-md">
+          <summary style="cursor:pointer;font-size:13px;font-weight:600;color:var(--accent);">Add Your Own Free ($0 / No-Card) API Keys (Stored Locally Only)</summary>
+          <p class="muted-note mt-sm">UTKARSH never uses leaked/scraped keys. Connect your own free personal keys (stored strictly in gitignored <code>data/providers.local.json</code> on Node server or browser <code>localStorage</code>). Note: GitHub Models was retired July 30, 2026.</p>
+          <div class="keys-grid">
+            <div><label class="field-label" for="cfgOllamaUrl">Ollama Local URL</label><input id="cfgOllamaUrl" class="text-input" placeholder="http://127.0.0.1:11434/api/chat" /></div>
+            <div><label class="field-label" for="cfgGeminiKey">Gemini AI Studio Key</label><input id="cfgGeminiKey" type="password" class="text-input" placeholder="AIza..." /></div>
+            <div><label class="field-label" for="cfgGroqKey">Groq Free Key</label><input id="cfgGroqKey" type="password" class="text-input" placeholder="gsk_..." /></div>
+            <div><label class="field-label" for="cfgOpenRouterKey">OpenRouter :free Key</label><input id="cfgOpenRouterKey" type="password" class="text-input" placeholder="sk-or-..." /></div>
+            <div><label class="field-label" for="cfgSambaNovaKey">SambaNova Free Key</label><input id="cfgSambaNovaKey" type="password" class="text-input" placeholder="Optional free key" /></div>
+          </div>
+          <button class="btn btn-primary btn-sm mt-sm" type="button" id="saveFreeKeysBtn">Save Locally &amp; Probe Pool</button>
+        </details>
+      </div>
+
+      <div class="feed-grid-2 mb-sm">
+        <div class="surface-card">
+          <span class="section-eyebrow">Zero-Quota GitHub Atom Feeds</span>
+          <h3 style="font-family:var(--font-serif);font-size:21px;margin:0 0 10px;">Latest Verified Releases</h3>
+          <div id="liveReleasesList" class="release-list"></div>
+        </div>
+        <div class="surface-card">
+          <span class="section-eyebrow">Live Hacker News Algolia API</span>
+          <h3 style="font-family:var(--font-serif);font-size:21px;margin:0 0 10px;">Fresh Open-Source Buzz</h3>
+          <div id="liveHnList" class="release-list"></div>
+        </div>
+      </div>
+
+      <div class="surface-card mb-sm">
+        <h3 style="font-family:var(--font-serif);font-size:21px;margin:0 0 10px;">Verified URL &amp; Latency Report</h3>
+        <div class="health-table-wrap">
+          <table class="health-table">
+            <thead><tr><th>Tool</th><th>Official URL</th><th>Status</th><th>Latency</th></tr></thead>
+            <tbody id="healthTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="surface-card">
+        <h3 style="font-family:var(--font-serif);font-size:21px;margin:0 0 10px;">Live Verification &amp; Rotation Log</h3>
+        <div id="statusLogsList" class="log-box"></div>
+      </div>
+    </section>
+
+    <!-- ── VIEW 9: MY STACK ───────────────────────────────────────────────── -->
+    <section id="view-stack" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">Saved Collections · Local Browser Storage</span>
+          <h2>My Free Software Stack</h2>
+          <p id="stackCountSummary">0 saved tools</p>
+        </div>
+        <div class="flex-row">
+          <button class="btn btn-sm" type="button" id="compareCollectionBtn">Compare Collection</button>
+          <button class="btn btn-sm" type="button" data-export-stack="ps1">Windows .ps1</button>
+          <button class="btn btn-sm" type="button" data-export-stack="sh">macOS brew .sh</button>
+          <button class="btn btn-sm" type="button" data-export-stack="linux">Linux .sh</button>
+          <button class="btn btn-sm" type="button" data-export-stack="md">Markdown</button>
+          <button class="btn btn-sm" type="button" data-export-stack="json">Export JSON</button>
+          <label class="btn btn-sm" style="cursor:pointer;">Import JSON<input id="importCollectionInput" type="file" accept=".json,application/json" hidden /></label>
+        </div>
+      </div>
+      <div class="surface-card mb-sm">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+          <span class="section-eyebrow" style="margin:0;">One-Click Starter Collections</span>
+        </div>
+        <div id="presetCollectionsStrip" class="chip-strip" style="margin:0;"></div>
+      </div>
+      <div class="surface-card mb-sm stack-collections-bar">
+        <div id="stackCollectionsTabs" class="chip-strip" style="margin:0;"></div>
+        <div class="flex-row" style="margin-left:auto;">
+          <input id="newCollectionInput" class="text-input" style="width:180px;padding:7px 10px;font-size:13px;" placeholder="New collection name…" aria-label="New collection name" />
+          <button id="createCollectionBtn" class="btn btn-primary btn-sm" type="button">+ Create</button>
+          <button id="deleteCollectionBtn" class="btn btn-sm" type="button" title="Delete current custom collection">Delete</button>
+        </div>
+      </div>
+      <div id="stackIntelligenceBox"></div>
+      <div id="stackGrid" class="tools-grid"></div>
+    </section>
+
+    <!-- ── VIEW 10: ABOUT, PLANS, GUIDE, HELP, BENEFITS & CONTACT ─────────── -->
+    <section id="view-about" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">About · Free Plans · Benefits · Guide · Contact</span>
+          <h2>UTKARSH v6.0.0 (V6V) Guide, Plans &amp; Contact</h2>
+          <p>Everything about how UTKARSH works, free-forever plans, real value/savings examples, Top 3 Spotlight, Help FAQ, and direct Gmail contact.</p>
+        </div>
+      </div>
+      <div id="aboutContainer"></div>
+    </section>
+
+    <!-- ── VIEW 11: SETTINGS (SOUND, 3D VFX, THEME, AI WEIGHTS) ───────────── -->
+    <section id="view-settings" class="view-section">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">Personalize Experience · Stored Locally</span>
+          <h2>Settings, Sound Effects &amp; AI Ranking Weights</h2>
+          <p>Control theme (System/Light/Dark/High-Contrast), card density, animations, 3D perspective tilt, Web Audio click sounds, privacy disclosures, and custom AI ranking weights.</p>
+        </div>
+      </div>
+      <div id="settingsContainer"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h4>UTKARSH v6.0.0 (V6V) · उत्कर्ष</h4>
+          <p>Free open-source archive with grounded AI chat &amp; weighted ranking, 5-tool comparison, live URL verification, zero-dependency Node.js server, and 10 offline browser tools.</p>
+          <p class="muted-note">Contact: <a href="mailto:UTKARSHSOLUNKE@gmail.com">UTKARSHSOLUNKE@gmail.com</a> · ID: <code>UTKARSH-OSS-ATLAS-v6V</code></p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-nav="discover">Full Atlas</button></li>
+            <li><button type="button" data-nav="ai">AI Chat &amp; Ranker</button></li>
+            <li><button type="button" data-nav="gems">Hidden Gems</button></li>
+            <li><button type="button" data-nav="github">GitHub Live Hub</button></li>
+            <li><button type="button" data-nav="about">About, Plans &amp; Guide</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>System</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-nav="status">Health &amp; Hourly Monitor</button></li>
+            <li><button type="button" data-nav="lab">10 Built-In Web Tools</button></li>
+            <li><button type="button" data-nav="alternatives">Savings Calculator</button></li>
+            <li><button type="button" data-nav="settings">Settings &amp; Sound FX</button></li>
+            <li><button type="button" data-nav="stack">My Stack Collections</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>UTKARSH v6.0.0 (V6V) Open Archive · AES-256-GCM Vault · Pure HTML / Vanilla JS / Zero-Dependency Node.js</span>
+        <span>Zero paywalls · Zero tracking cookies · Always verify upstream checksums &amp; licenses</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tool Detail Slide-Over Drawer -->
+  <div id="drawerBackdrop" class="backdrop"></div>
+  <aside id="toolDrawer" class="drawer" aria-label="Tool dossier">
+    <div class="drawer-header">
+      <div style="display:flex;align-items:flex-start;gap:12px;min-width:0;">
+        <div style="min-width:0;">
+          <div id="drawerBadgeRow" style="display:flex;align-items:center;gap:10px;margin-bottom:6px;"></div>
+          <h2 id="drawerTitle">Tool</h2>
+          <div id="drawerRepo" class="tool-repo"></div>
+        </div>
+      </div>
+      <button id="drawerClose" class="icon-btn" type="button" aria-label="Close details">✕</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+  </aside>
+
+  <!-- Modals -->
+  <div id="modalBackdrop" class="backdrop"></div>
+  <div id="cmdModal" class="modal" role="dialog" aria-modal="true" aria-label="Quick search">
+    <div class="modal-card">
+      <input id="cmdInput" type="search" class="cmd-input" placeholder="Search tools, ask AI to rank, or jump to a built-in utility…" />
+      <div id="cmdResults" class="cmd-results"></div>
+    </div>
+  </div>
+  <div id="previewModal" class="modal" role="dialog" aria-modal="true" aria-label="Quick preview">
+    <div class="modal-card">
+      <div class="drawer-header" style="padding:0 0 12px;border-bottom:1px solid var(--border);">
+        <span class="section-eyebrow" style="margin:0;">Instant Preview</span>
+        <button id="previewCloseBtn" class="icon-btn" type="button" aria-label="Close preview">✕</button>
+      </div>
+      <div id="previewModalBody" class="mt-sm"></div>
+    </div>
+  </div>
+  <div id="compareModal" class="modal" role="dialog" aria-modal="true" aria-label="Compare tools">
+    <div class="modal-card modal-wide">
+      <div class="drawer-header">
+        <div><span class="section-eyebrow">Side-by-Side Matrix · Up to 5 Tools</span><h2 style="font-size:24px;">Compare Selected Tools</h2></div>
+        <div class="flex-row">
+          <label class="chip" style="cursor:pointer;"><input type="checkbox" id="compareDiffToggle" style="margin-right:4px;" />Highlight Diffs</label>
+          <button id="compareExportMd" class="btn btn-sm" type="button">Export .md</button>
+          <button id="compareExportJson" class="btn btn-sm" type="button">Export .json</button>
+          <button id="compareCloseBtn" class="icon-btn" type="button" aria-label="Close comparison">✕</button>
+        </div>
+      </div>
+      <div id="compareRecsBar" class="mb-sm"></div>
+      <div id="compareTableBody" class="compare-table-wrap"></div>
+    </div>
+  </div>
+
+  <div id="compareTray" class="compare-tray" aria-live="polite">
+    <div id="comparePills" class="compare-pills"></div>
+    <button id="compareOpenBtn" class="btn btn-primary btn-sm" type="button">Compare</button>
+    <button id="compareClearBtn" class="btn btn-sm btn-ghost" style="color:inherit;" type="button">Clear</button>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="./js/catalog.js"></script>
+  <script src="./js/catalog-v2.js"></script>
+  <script src="./js/catalog-v6.js"></script>
+  <script src="./js/icons.js"></script>
+  <script src="./js/about-settings.js"></script>
+  <script src="./js/audio-fx.js"></script>
+  <script src="./js/ai-engine.js"></script>
+  <script src="./js/github.js"></script>
+  <script src="./js/tools.js"></script>
+  <script src="./js/monitor.js"></script>
+  <script src="./js/app.js"></script>
+  <script src="./js/vfx-3d.js"></script>
+</body>
+</html>

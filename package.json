@@ -1,0 +1,16 @@
+{
+  "name": "utkarsh-open-archive",
+  "version": "6.0.0",
+  "description": "UTKARSH — Free Open-Source Atlas, AI Reasoning Ranker, Auto-Rotating Free API Router, Live Health Verifier & Browser Utility Suite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/utkarsh.test.js",
+    "verify": "node scripts/verify-catalog.js",
+    "build:standalone": "python3 scripts/build-standalone.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
