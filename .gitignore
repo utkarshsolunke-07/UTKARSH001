@@ -1,0 +1,15 @@
+# Local secrets and environment files (NEVER commit these!)
+.env
+.env.*
+data/providers.local.json
+
+# Dependencies & logs
+node_modules/
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
