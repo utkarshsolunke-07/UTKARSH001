@@ -1,0 +1,249 @@
+{
+  "updatedAt": "2026-12-24T17:38:05.785Z",
+  "hnTrends": [
+    {
+      "title": "Show HN: Stylus – agentic vector graphics editor",
+      "url": "https://stylus.dev/",
+      "points": 1,
+      "comments": 0,
+      "createdAt": "2026-12-24T16:58:31Z"
+    },
+    {
+      "title": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
+      "url": "https://github.com/A79-ai/ampup-memory-obsidian",
+      "points": 3,
+      "comments": 0,
+      "createdAt": "2026-12-24T16:26:45Z"
+    },
+    {
+      "title": "Show HN: Skylight – An open source dynamic island for desktops",
+      "url": "https://github.com/COPPSARY/skylight",
+      "points": 3,
+      "comments": 0,
+      "createdAt": "2026-12-24T16:14:52Z"
+    },
+    {
+      "title": "Show HN: EdgeForager is a free open-source AI agent for market research",
+      "url": "https://github.com/weijianzhg/edgeforager",
+      "points": 2,
+      "comments": 0,
+      "createdAt": "2026-12-24T15:29:18Z"
+    },
+    {
+      "title": "Show HN: DocTwill – Let agents read old Office, CAD and .xlsm files",
+      "url": "https://www.doctwill.com/",
+      "points": 1,
+      "comments": 0,
+      "createdAt": "2026-12-24T14:33:27Z"
+    },
+    {
+      "title": "Show HN: Kedo – open-source Gantt planner and time tracker",
+      "url": "https://printf.app/kedo/",
+      "points": 3,
+      "comments": 0,
+      "createdAt": "2026-12-24T03:13:37Z"
+    },
+    {
+      "title": "Show HN: Open-source video dubbing and lip-sync",
+      "url": "https://hectorrguez.github.io/libredub/",
+      "points": 1,
+      "comments": 0,
+      "createdAt": "2026-12-24T01:08:46Z"
+    },
+    {
+      "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+      "url": "https://github.com/Dayyoung/snshero-ep3/",
+      "points": 3,
+      "comments": 1,
+      "createdAt": "2026-12-24T00:47:33Z"
+    },
+    {
+      "title": "Show HN: Negotiated US health care prices made transparent and open source",
+      "url": "https://benefitpredict.org/",
+      "points": 2,
+      "comments": 1,
+      "createdAt": "2026-12-24T00:33:12Z"
+    },
+    {
+      "title": "Show HN: AI Content Studio – open-source, looking for partners/developers",
+      "url": "https://github.com/naqashafzal/AI-Content-Studio",
+      "points": 1,
+      "comments": 0,
+      "createdAt": "2026-12-24T00:16:02Z"
+    },
+    {
+      "title": "Show HN: Zero WebGL optical engine for the web",
+      "url": "https://glascii.dev/",
+      "points": 1,
+      "comments": 0,
+      "createdAt": "2026-12-23T22:00:02Z"
+    },
+    {
+      "title": "Show HN: Find the IR Code for Any TV with a Flipper Zero and Apple Watch",
+      "url": "https://github.com/bcanata/flipper-smart-ir-remote",
+      "points": 2,
+      "comments": 0,
+      "createdAt": "2026-12-23T18:27:50Z"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "version": "3.6.3 Annotation and text editor improvements, shared signing upgrades and bug fixes",
+      "updated": "2026-12-24T16:37:52Z",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.3"
+    },
+    {
+      "repo": "sxyazi/yazi",
+      "version": "Nightly Build",
+      "updated": "2026-12-24T14:38:55Z",
+      "url": "https://github.com/sxyazi/yazi/releases/tag/nightly"
+    },
+    {
+      "repo": "ollama/ollama",
+      "version": "v0.40.26",
+      "updated": "2026-12-24T05:32:16Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+    },
+    {
+      "repo": "ImranR98/Obtainium",
+      "version": "v1.7.6",
+      "updated": "2026-12-18T05:01:20Z",
+      "url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.6"
+    },
+    {
+      "repo": "localsend/localsend",
+      "version": "v1.19.1",
+      "updated": "2026-12-12T21:59:20Z",
+      "url": "https://github.com/localsend/localsend/releases/tag/v1.19.1"
+    },
+    {
+      "repo": "mifi/lossless-cut",
+      "version": "3.70.3",
+      "updated": "2026-12-07T11:52:42Z",
+      "url": "https://github.com/mifi/lossless-cut/releases/tag/v3.70.3"
+    },
+    {
+      "repo": "ventoy/Ventoy",
+      "version": "Ventoy 1.1.19 release",
+      "updated": "2026-12-04T11:46:59Z",
+      "url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19"
+    },
+    {
+      "repo": "usebruno/bruno",
+      "version": "v4.4.0",
+      "updated": "2026-11-24T17:37:49Z",
+      "url": "https://github.com/usebruno/bruno/releases/tag/v4.4.0"
+    },
+    {
+      "repo": "TeamNewPipe/NewPipe",
+      "version": "v0.29.3",
+      "updated": "2026-11-14T20:19:57Z",
+      "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3"
+    },
+    {
+      "repo": "pocketbase/pocketbase",
+      "version": "v0.40.6 Release",
+      "updated": "2026-10-23T11:25:50Z",
+      "url": "https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6"
+    },
+    {
+      "repo": "typst/typst",
+      "version": "Version 0.15.1 (July 17, 2026)",
+      "updated": "2026-07-17T11:23:08Z",
+      "url": "https://github.com/typst/typst/releases/tag/v0.15.1"
+    },
+    {
+      "repo": "upscayl/upscayl",
+      "version": "v2.15.1",
+      "updated": "2024-12-25T16:05:21Z",
+      "url": "https://github.com/upscayl/upscayl/releases/tag/v2.15.1"
+    }
+  ],
+  "flathub": {
+    "localsend": {
+      "id": "org.localsend.localsend_app",
+      "name": "LocalSend",
+      "summary": "Share files to nearby devices",
+      "updatedAt": "2026-12-24T17:38:05.714Z"
+    },
+    "libreoffice": {
+      "id": "org.libreoffice.LibreOffice",
+      "name": "LibreOffice",
+      "summary": "The LibreOffice productivity suite",
+      "updatedAt": "2026-12-23T19:14:49.881Z"
+    },
+    "inkscape": {
+      "id": "org.inkscape.Inkscape",
+      "name": "Inkscape",
+      "summary": "Vector Graphics Editor",
+      "updatedAt": "2026-12-24T17:38:05.702Z"
+    },
+    "upscayl": {
+      "id": "org.upscayl.Upscayl",
+      "name": "Upscayl",
+      "summary": "Free and Open Source AI Image Upscaler",
+      "updatedAt": "2026-12-24T17:38:05.785Z"
+    },
+    "gimp": {
+      "id": "org.gimp.GIMP",
+      "name": "GNU Image Manipulation Program",
+      "summary": "High-end image creation and manipulation",
+      "updatedAt": "2026-12-24T17:38:05.719Z"
+    },
+    "krita": {
+      "id": "org.kde.krita",
+      "name": "Krita",
+      "summary": "Digital Painting, Creative Freedom",
+      "updatedAt": "2026-12-24T17:38:05.673Z"
+    },
+    "darktable": {
+      "id": "org.darktable.Darktable",
+      "name": "darktable",
+      "summary": "Organize and develop images from digital cameras",
+      "updatedAt": "2026-12-24T17:38:05.673Z"
+    },
+    "vlc": {
+      "id": "org.videolan.VLC",
+      "name": "VLC",
+      "summary": "VLC media player, the open-source multimedia player",
+      "updatedAt": "2026-12-24T17:38:05.649Z"
+    },
+    "blender": {
+      "id": "org.blender.Blender",
+      "name": "Blender",
+      "summary": "Free and open source 3D creation suite",
+      "updatedAt": "2026-12-24T17:38:05.702Z"
+    },
+    "kdenlive": {
+      "id": "org.kde.kdenlive",
+      "name": "Kdenlive",
+      "summary": "Video editor",
+      "updatedAt": "2026-12-24T17:38:05.701Z"
+    },
+    "obs": {
+      "id": "com.obsproject.Studio",
+      "name": "OBS Studio",
+      "summary": "Live stream and record videos",
+      "updatedAt": "2026-12-24T17:38:05.649Z"
+    },
+    "audacity": {
+      "id": "org.audacityteam.Audacity",
+      "name": "Audacity",
+      "summary": "Audacity is the world's most popular audio editing and recording app",
+      "updatedAt": "2026-12-23T19:14:49.982Z"
+    },
+    "imhex": {
+      "id": "net.werwolv.ImHex",
+      "name": "ImHex",
+      "summary": "Modern REing Hex Editor",
+      "updatedAt": "2026-12-24T17:38:05.714Z"
+    },
+    "deskflow": {
+      "id": "org.deskflow.deskflow",
+      "name": "Deskflow",
+      "summary": "Software Keyboard and mouse sharing",
+      "updatedAt": "2026-12-24T17:38:05.772Z"
+    }
+  }
+}

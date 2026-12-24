@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sindresorhus",
+    "name": "Awesome Master List",
+    "repo": "sindresorhus/awesome",
+    "branch": "main",
+    "path": "readme.md",
+    "desc": "Meta-index of hundreds of curated topics."
+  },
+  {
+    "id": "free-for-dev",
+    "name": "Free for Developers",
+    "repo": "ripienaar/free-for-dev",
+    "branch": "master",
+    "path": "README.md",
+    "desc": "Genuine free tiers for hosting, DBs, CI/CD, APIs."
+  },
+  {
+    "id": "public-apis",
+    "name": "Public Free APIs",
+    "repo": "public-apis/public-apis",
+    "branch": "master",
+    "path": "README.md",
+    "desc": "1,400+ open APIs across weather, space, books, data."
+  },
+  {
+    "id": "selfhosted",
+    "name": "Awesome Selfhosted",
+    "repo": "awesome-selfhosted/awesome-selfhosted",
+    "branch": "master",
+    "path": "README.md",
+    "desc": "Self-hostable open-source web software."
+  },
+  {
+    "id": "privacy",
+    "name": "Awesome Privacy",
+    "repo": "lissy93/awesome-privacy",
+    "branch": "main",
+    "path": "README.md",
+    "desc": "Privacy-respecting alternatives to big-tech apps."
+  },
+  {
+    "id": "books",
+    "name": "Free Programming Books",
+    "repo": "EbookFoundation/free-programming-books",
+    "branch": "main",
+    "path": "books/free-programming-books-langs.md",
+    "desc": "Thousands of free CS and programming books."
+  },
+  {
+    "id": "definitive",
+    "name": "Definitive Open Source",
+    "repo": "mustbeperfect/definitive-opensource",
+    "branch": "main",
+    "path": "README.md",
+    "desc": "Single best open-source pick per everyday category."
+  },
+  {
+    "id": "useful",
+    "name": "500+ Useful Projects",
+    "repo": "Furthir/awesome-useful-projects",
+    "branch": "main",
+    "path": "README.md",
+    "desc": "Everyday practical open-source gems."
+  },
+  {
+    "id": "android-foss",
+    "name": "Android FOSS Directory",
+    "repo": "offa/android-foss",
+    "branch": "master",
+    "path": "README.md",
+    "desc": "Hundreds of verified open-source Android apps from F-Droid & GitHub."
+  },
+  {
+    "id": "hardware",
+    "name": "Open-Source Hardware",
+    "repo": "aolofsson/awesome-opensource-hardware",
+    "branch": "master",
+    "path": "README.md",
+    "desc": "PCB, FPGA, CAD, robotics & electronics open-source tools."
+  }
+]

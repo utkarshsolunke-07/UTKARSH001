@@ -1,0 +1,17 @@
+{
+  "name": "UTKARSH v6.0.0 (V6V) — Encrypted Open-Source Atlas",
+  "short_name": "UTKARSH",
+  "description": "Free open-source software discovery platform with AI reasoning, live URL verification, GitHub Hub, and 10 offline browser utilities.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#0F5C4D",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
